@@ -7,6 +7,7 @@ CFLAGS=-Wall -O2 -DHAS_VSNPRINTF -I/usr/include/ncurses
 
 ## Linux
 # CFLAGS=-Wall -O2 -DHAS_VSNPRINTF -I/usr/include/ncurses
+# LFLAGS= -lncursesw
 
 ## Solaris / IRIX
 # CFLAGS=-Wall -O2
