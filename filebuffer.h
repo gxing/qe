@@ -133,8 +133,8 @@ protected:
     void	      display_status(void);
     void	      load_workbuffer(void);
     void	      write_workbuffer(const int force);
-    virtual void      refresh_clientarea(const int  bflflag);
-    virtual void      refresh_bufferline(void);
+    virtual void  refresh_clientarea(const int  bflflag);
+    void          refresh_bufferline(void);
     void	      refresh_cmdarea(void);
     void	      display_filename(void);
     int 	      dirty_buffer(const int force = 0);

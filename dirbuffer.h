@@ -49,7 +49,7 @@ private:
 protected:
     virtual int      do_function_key(const int	key);
     virtual void     refresh_clientarea(const int  bflflag);
-    virtual void     refresh_bufferline(const int  type);
+    void     refresh_bufferline(const int  type);
 
 public:
     virtual int      cmd_save(void);
