@@ -1,59 +1,59 @@
-	   qe -- UNIX ª©¥»ªº PE2
+	   qe -- UNIX ç‰ˆæœ¬çš„ PE2
 	   ---------------------
 
-¤@¡BÃö©ó qe
+ä¸€ã€é—œæ–¼ qe
 
-    qe ¬O¤@­Ó¼Ò¥é PE2 ªº½s¿èµ{¦¡¡A¥s qe ªº­ì¦]¥u¬O¦]¬°¦r¥À Q ¬O±Æ¦b P ¤§«á¡C
-    ©M DOS ¤£¦Pªº¬O¡AUNIX ¨S¦³¨º»ò¦hÁä¥i¥Î¡A¦Ó¥B¤£¦Pªº Terminal ªºÁä½X¤]²¤¦³
-    ¤£¦P¡C¦]¦¹¤@¨Ç±`¥Îªº function ³Ì¦n©w¸q¨ì Control Key ©Î Meta Key ¤W¡A¥H
-    §K¤£³ô¨Ï¥Î¡C
+    qe æ˜¯ä¸€å€‹æ¨¡ä»¿ PE2 çš„ç·¨è¼¯ç¨‹å¼ï¼Œå« qe çš„åŸå› åªæ˜¯å› ç‚ºå­—æ¯ Q æ˜¯æ’åœ¨ P ä¹‹å¾Œã€‚
+    å’Œ DOS ä¸åŒçš„æ˜¯ï¼ŒUNIX æ²’æœ‰é‚£éº¼å¤šéµå¯ç”¨ï¼Œè€Œä¸”ä¸åŒçš„ Terminal çš„éµç¢¼ä¹Ÿç•¥æœ‰
+    ä¸åŒã€‚å› æ­¤ä¸€äº›å¸¸ç”¨çš„ function æœ€å¥½å®šç¾©åˆ° Control Key æˆ– Meta Key ä¸Šï¼Œä»¥
+    å…ä¸å ªä½¿ç”¨ã€‚
 
-    QE ªººô¯¸¦b http://www.cc.ncu.edu.tw/~center5/product/qe/
+    QE çš„ç¶²ç«™åœ¨ http://www.cc.ncu.edu.tw/~center5/product/qe/
 
 
-¤G¡B¦w¸Ë
+äºŒã€å®‰è£
 
-    QE ¬O¥H C++ »y¨¥¼¶¼gªº¡A°£¤F¨ì
+    QE æ˜¯ä»¥ C++ èªè¨€æ’°å¯«çš„ï¼Œé™¤äº†åˆ°
     http://www.cc.ncu.edu.tw/~center5/product/qe/
-    ¤U¸ü³Ì·sª©ªº QE µ{¦¡¥~¡A±z»İ­n¦b±zªº¾÷¾¹¤W¥ı¦w¸Ë¦n¤U¦C³nÅé:
+    ä¸‹è¼‰æœ€æ–°ç‰ˆçš„ QE ç¨‹å¼å¤–ï¼Œæ‚¨éœ€è¦åœ¨æ‚¨çš„æ©Ÿå™¨ä¸Šå…ˆå®‰è£å¥½ä¸‹åˆ—è»Ÿé«”:
 
     g++:       GNU C++ Compiler
-	       °Ñ¦Òª©¥» 	     gcc-2.8.1.tar.gz
+	       åƒè€ƒç‰ˆæœ¬ 	     gcc-2.8.1.tar.gz
 				     libstdc++-2.8.1.1.tar.gz
     ncurses:   GNU Curses
-	       °Ñ¦Òª©¥» 	     ncurses-4.2.tar.gz
+	       åƒè€ƒç‰ˆæœ¬ 	     ncurses-4.2.tar.gz
 
-    ±N QE ¸Ñ¶}¡A¬İ¬İ Makefile ¬O§_¦³­n­×§ïªº¦a¤è¡C°õ¦æ
+    å°‡ QE è§£é–‹ï¼Œçœ‹çœ‹ Makefile æ˜¯å¦æœ‰è¦ä¿®æ”¹çš„åœ°æ–¹ã€‚åŸ·è¡Œ
 
-    make	  --> ¶i¦æ½sÄ¶
-    make install  --> ¶i¦æ¦w¸Ë
+    make	  --> é€²è¡Œç·¨è­¯
+    make install  --> é€²è¡Œå®‰è£
 
 
-¤T¡BÀô¹Ò³]©w
+ä¸‰ã€ç’°å¢ƒè¨­å®š
 
-    QE ¦b¦w¸Ë«á¬O©ñ¦b /usr/local/bin ¤U¡A¥t¥~¨t²Îªº profile ¤Î help
-    file ¤À§O¬O qe.pro ¤Î qe.hlp ³£¦w¸Ë¦b /usr/local/etc ¤U
+    QE åœ¨å®‰è£å¾Œæ˜¯æ”¾åœ¨ /usr/local/bin ä¸‹ï¼Œå¦å¤–ç³»çµ±çš„ profile åŠ help
+    file åˆ†åˆ¥æ˜¯ qe.pro åŠ qe.hlp éƒ½å®‰è£åœ¨ /usr/local/etc ä¸‹
 
-    QE ªº¥\¯àÁä©w¸q¬O¼g¦b qe.pro ÀÉ¡A©Î¨Ï¥ÎªÌ®a¥Ø¿ıªº .qerc ÀÉ¡C©w¸q
-    ªº¤è¦¡©M PE2 «D±`ªº±µªñ¡A½Ğ¦Û¦æ°Ñ¦Ò PE2 ªº¨Ï¥Î¤â¥U¡C
+    QE çš„åŠŸèƒ½éµå®šç¾©æ˜¯å¯«åœ¨ qe.pro æª”ï¼Œæˆ–ä½¿ç”¨è€…å®¶ç›®éŒ„çš„ .qerc æª”ã€‚å®šç¾©
+    çš„æ–¹å¼å’Œ PE2 éå¸¸çš„æ¥è¿‘ï¼Œè«‹è‡ªè¡Œåƒè€ƒ PE2 çš„ä½¿ç”¨æ‰‹å†Šã€‚
 
-    QE ¯à¥H±m¦âªº¤è¦¡Åã¥Ü¡A¦ı»P¨Ï¥Îªº Terminal ¦³Ãö¡C¦p Linux ©Î FreeBSD
-    ªº console¡Axcin ªº crxvt ©Î¨ä¥¦¤ä´©±m¦âªº Terminal¡C¦ı¨Ï¥Î crxvt ©Î
-    ¨ä¥¦¨ã color ¯à¤Oªº X term »İ­n±N TERM ªºÀô¹ÒÅÜ¼Æ³]¦¨ xterm-color¡B
-    color_xterm ©Î rxvt (¦U¨t²Î²¤¦³¤£¦P)¡C³]©wªº¤èªk¬O
+    QE èƒ½ä»¥å½©è‰²çš„æ–¹å¼é¡¯ç¤ºï¼Œä½†èˆ‡ä½¿ç”¨çš„ Terminal æœ‰é—œã€‚å¦‚ Linux æˆ– FreeBSD
+    çš„ consoleï¼Œxcin çš„ crxvt æˆ–å…¶å®ƒæ”¯æ´å½©è‰²çš„ Terminalã€‚ä½†ä½¿ç”¨ crxvt æˆ–
+    å…¶å®ƒå…· color èƒ½åŠ›çš„ X term éœ€è¦å°‡ TERM çš„ç’°å¢ƒè®Šæ•¸è¨­æˆ xterm-colorã€
+    color_xterm æˆ– rxvt (å„ç³»çµ±ç•¥æœ‰ä¸åŒ)ã€‚è¨­å®šçš„æ–¹æ³•æ˜¯
 
-    setenv TERM xterm-color	       -->  csh ©Î tcsh
+    setenv TERM xterm-color	       -->  csh æˆ– tcsh
 
-    TERM=xterm-color		       -->  sh¡Bksh¡Bbash
+    TERM=xterm-color		       -->  shã€kshã€bash
     export TERM
 
-    ¥t¥~¡A±z¤]¥i¥H§Q¥Î QE ªº Command Line option¡A§ïÅÜ TERM ªº³]©w¡A¦p:
+    å¦å¤–ï¼Œæ‚¨ä¹Ÿå¯ä»¥åˆ©ç”¨ QE çš„ Command Line optionï¼Œæ”¹è®Š TERM çš„è¨­å®šï¼Œå¦‚:
 
     qe -t xterm-color
 
-    ¤£¹L¡A³oºØ¤è¦¡¦b¬Y¨Ç¥­¥x¤£ Work
+    ä¸éï¼Œé€™ç¨®æ–¹å¼åœ¨æŸäº›å¹³å°ä¸ Work
 
-    ¥i¥H¥Î Shell Scrip ¨Ó°µ¡A¦p
+    å¯ä»¥ç”¨ Shell Scrip ä¾†åšï¼Œå¦‚
 
     --------------------------------------
     #!/bin/sh
@@ -69,222 +69,222 @@
     -------------------------------------
 
 
-¥|¡B°õ¦æ qe
+å››ã€åŸ·è¡Œ qe
 
-    qe ¦³¤U¦C°Ñ¼Æ¥i¨Ñ¨Ï¥Î
+    qe æœ‰ä¸‹åˆ—åƒæ•¸å¯ä¾›ä½¿ç”¨
 
-      -h    ¬İ¬İ qe ¦³¨º¨Ç°Ñ¼Æ
-      -t    ³]©w Terminal Type¡A¦p qe -t xterm-color
-      -p    «ü©w profile ¨ú¥N ~/.qerc
+      -h    çœ‹çœ‹ qe æœ‰é‚£äº›åƒæ•¸
+      -t    è¨­å®š Terminal Typeï¼Œå¦‚ qe -t xterm-color
+      -p    æŒ‡å®š profile å–ä»£ ~/.qerc
 
-¤­¡BBUG
+äº”ã€BUG
 
-    ·í±zµo²{ QE µ{¦¡¦³¥ô¦ó BUG ®É¡A½Ğ Email µ¹ center5@cc.ncu.edu.tw
-    ¥H«K¦b¤U¤@­Óª©¥»§ó¥¿¡C
+    ç•¶æ‚¨ç™¼ç¾ QE ç¨‹å¼æœ‰ä»»ä½• BUG æ™‚ï¼Œè«‹ Email çµ¦ center5@cc.ncu.edu.tw
+    ä»¥ä¾¿åœ¨ä¸‹ä¸€å€‹ç‰ˆæœ¬æ›´æ­£ã€‚
 
-¤»¡Bprofile ¤º®e¤ÎÁ{®ÉªºÀô¹Ò³]©w
+å…­ã€profile å…§å®¹åŠè‡¨æ™‚çš„ç’°å¢ƒè¨­å®š
 
-    SET ¨t¦C
+    SET ç³»åˆ—
 
-      set blankcompress on/off	(¦sÀÉ®É­n¤£­n§â space À£¦¨ TAB)
-	¥i¦b©R¥O¦æ¤U [?b] ¬d¸ß¥Ø«eª¬ºA©Î¦b©R¥O¦æÁ{®É­×§ï³]©w
+      set blankcompress on/off	(å­˜æª”æ™‚è¦ä¸è¦æŠŠ space å£“æˆ TAB)
+	å¯åœ¨å‘½ä»¤è¡Œä¸‹ [?b] æŸ¥è©¢ç›®å‰ç‹€æ…‹æˆ–åœ¨å‘½ä»¤è¡Œè‡¨æ™‚ä¿®æ”¹è¨­å®š
 
 
-      set searchcase exact/any	(·j´M©Î¨ú¥N®É¬O§_©¿²¤¤j¤p¼g)
-	¥i¦b©R¥O¦æ¤U [?s] ¬d¸ß
-	set searchcase exact   ¤j¤p¼g°Ï¤À
-	set searchcase any     ¤j¤p¼g¤£°Ï¤À
+      set searchcase exact/any	(æœå°‹æˆ–å–ä»£æ™‚æ˜¯å¦å¿½ç•¥å¤§å°å¯«)
+	å¯åœ¨å‘½ä»¤è¡Œä¸‹ [?s] æŸ¥è©¢
+	set searchcase exact   å¤§å°å¯«å€åˆ†
+	set searchcase any     å¤§å°å¯«ä¸å€åˆ†
 
-      set big5 on/off/auto	(¤¤¤å°T®§Åã¥Ü¶}Ãö)
-	¥i¦b©R¥O¦æ¤U [?5] ¬d¸ß
-	set big5 on		¤¤¤å°T®§
-	set big5 off		­^¤å°T®§
-	set big5 auto		¦Û°Ê¤¤­^¼Ò¦¡ (¥H LANG Àô¹ÒÅÜ¼Æ¨M©w¡A¥u­n¬O
-				zh_TW ¶}ÀY®É¡A´N³]¬°¤¤¤å¡A§_«h­^¤å)
+      set big5 on/off/auto	(ä¸­æ–‡è¨Šæ¯é¡¯ç¤ºé–‹é—œ)
+	å¯åœ¨å‘½ä»¤è¡Œä¸‹ [?5] æŸ¥è©¢
+	set big5 on		ä¸­æ–‡è¨Šæ¯
+	set big5 off		è‹±æ–‡è¨Šæ¯
+	set big5 auto		è‡ªå‹•ä¸­è‹±æ¨¡å¼ (ä»¥ LANG ç’°å¢ƒè®Šæ•¸æ±ºå®šï¼Œåªè¦æ˜¯
+				zh_TW é–‹é ­æ™‚ï¼Œå°±è¨­ç‚ºä¸­æ–‡ï¼Œå¦å‰‡è‹±æ–‡)
 
-      set history-key none/up/down/both  (·í´å¼Ğ¦b©R¥O¦C®É¥s¥X¾ú¥v©R¥OªºÁä)
-	set history-key none	Ãö³¬
-	set history-key up	¦V¤WÁä
-	set history-key down	¦V¤UÁä
-	set history-key both	¤W¡B¤UÁä
+      set history-key none/up/down/both  (ç•¶æ¸¸æ¨™åœ¨å‘½ä»¤åˆ—æ™‚å«å‡ºæ­·å²å‘½ä»¤çš„éµ)
+	set history-key none	é—œé–‰
+	set history-key up	å‘ä¸Šéµ
+	set history-key down	å‘ä¸‹éµ
+	set history-key both	ä¸Šã€ä¸‹éµ
 
-      set dir-sort-by name/time/size  (Åª¥Ø¿ı®É±Æ§Ç¤è¦¡)
-	set dir-sort-by name	¨ÌÀÉ¦W±Æ§Ç
-	set dir-sort-by time	¨ÌÀÉ®×­×§ï¤é´Á±Æ§Ç
-	set dir-sort-by size	¨ÌÀÉ®×¤j¤p±Æ§Ç
+      set dir-sort-by name/time/size  (è®€ç›®éŒ„æ™‚æ’åºæ–¹å¼)
+	set dir-sort-by name	ä¾æª”åæ’åº
+	set dir-sort-by time	ä¾æª”æ¡ˆä¿®æ”¹æ—¥æœŸæ’åº
+	set dir-sort-by size	ä¾æª”æ¡ˆå¤§å°æ’åº
 
 
       set ctrl-k on/off
       set ctrl-q on/off
       set ctrl-x on/off
 
-	¦]©ó UNIX ¤W¥i§Q¥ÎªºÁä¤Ö«Ü¦h¡A¦]¦¹ QE ¤¹³\¨Ï¥ÎªÌ¥H
-	Ctrl-K (°Ñ¦Ò joe ©Î WordStar) ©Î Ctrl-Q (°Ñ¦Òº~®Ñ) ©Î
-	Ctrl-X (°Ñ¦Ò Emacs) ·f°t¨ä¥¦Áä¡C·f°tªºÁä¥i¥H¬O­^¤å¦r¥À©Î
-	¼Æ¦r¡A¤À§O¥H k- q- x- ªí¥Ü¡C¦p k-q ¥Nªí Ctrl-K Q
-	¦Ó def k-q = [quit] «h¥i¥H±N QE ©w¸q¦p JOE ¤@¯ëªº¥\¯à¡A
-	¦ı­n set ctrl-k on¡A¦ı·|¥¢¥h ctrl-k ªº­ì¦³¥\¯à¡C
+	å› æ–¼ UNIX ä¸Šå¯åˆ©ç”¨çš„éµå°‘å¾ˆå¤šï¼Œå› æ­¤ QE å…è¨±ä½¿ç”¨è€…ä»¥
+	Ctrl-K (åƒè€ƒ joe æˆ– WordStar) æˆ– Ctrl-Q (åƒè€ƒæ¼¢æ›¸) æˆ–
+	Ctrl-X (åƒè€ƒ Emacs) æ­é…å…¶å®ƒéµã€‚æ­é…çš„éµå¯ä»¥æ˜¯è‹±æ–‡å­—æ¯æˆ–
+	æ•¸å­—ï¼Œåˆ†åˆ¥ä»¥ k- q- x- è¡¨ç¤ºã€‚å¦‚ k-q ä»£è¡¨ Ctrl-K Q
+	è€Œ def k-q = [quit] å‰‡å¯ä»¥å°‡ QE å®šç¾©å¦‚ JOE ä¸€èˆ¬çš„åŠŸèƒ½ï¼Œ
+	ä½†è¦ set ctrl-k onï¼Œä½†æœƒå¤±å» ctrl-k çš„åŸæœ‰åŠŸèƒ½ã€‚
 
-	¦b©R¥O­n¬d¸ß¥Ø«e³o¨Ç¥\¯à¶}Ãöª¬ªp¥i¤À§O¥H [?k]¡B[?q] ¤Î [?x]
-	¬d¸ß¡A¤]¥i¦b Editing ª¬ºA¤Uª½±µ­×§ï¡C
+	åœ¨å‘½ä»¤è¦æŸ¥è©¢ç›®å‰é€™äº›åŠŸèƒ½é–‹é—œç‹€æ³å¯åˆ†åˆ¥ä»¥ [?k]ã€[?q] åŠ [?x]
+	æŸ¥è©¢ï¼Œä¹Ÿå¯åœ¨ Editing ç‹€æ…‹ä¸‹ç›´æ¥ä¿®æ”¹ã€‚
 
 
-    DEF ¨t¦C
+    DEF ç³»åˆ—
 
-	def ©Î d ªº«ü¥O¬O¥Î¨Ó©w¸q«öÁäªº¥¨¶°«ü¥O¡A¦p:
+	def æˆ– d çš„æŒ‡ä»¤æ˜¯ç”¨ä¾†å®šç¾©æŒ‰éµçš„å·¨é›†æŒ‡ä»¤ï¼Œå¦‚:
 	def enter=[il][up][fn][down]
-	Á{®É¼gªº¥¨¶°¤]¥iª½¦b©R¥O¦æ¤U¡A¥i¥ß§Y¥Í®Ä (¦ıÂ÷¶}«á¤£·|³Q¦s¤U¨Ó)
+	è‡¨æ™‚å¯«çš„å·¨é›†ä¹Ÿå¯ç›´åœ¨å‘½ä»¤è¡Œä¸‹ï¼Œå¯ç«‹å³ç”Ÿæ•ˆ (ä½†é›¢é–‹å¾Œä¸æœƒè¢«å­˜ä¸‹ä¾†)
 
 
-¤C¡B©R¥O¦Cªº«ü¥O
+ä¸ƒã€å‘½ä»¤åˆ—çš„æŒ‡ä»¤
 
-    1. ÅªÀÉ:	     e filename ©Î edit filename
+    1. è®€æª”:	     e filename æˆ– edit filename
 
-    2. ¦sÀÉ:	     save  (¥Ø«e¤£¤ä´© save filename)
+    2. å­˜æª”:	     save  (ç›®å‰ä¸æ”¯æ´ save filename)
 
-    3. ¦sÀÉ¨ÃÂ÷¶}:   file
+    3. å­˜æª”ä¸¦é›¢é–‹:   file
 
-    4. Â÷¶}:	     quit ©Î q ©Î [quit]
+    4. é›¢é–‹:	     quit æˆ– q æˆ– [quit]
 
-    5. §ïÀÉ¦W:	     n filename ©Î name filename
+    5. æ”¹æª”å:	     n filename æˆ– name filename
 
-    6. ¬İ¥Ø¿ı:	     dir ©Î dir path
-		     dir «á¥i¥H¥ú´Î¿ï°µ cd ©ÎÅªÀÉªº°Ê§@
+    6. çœ‹ç›®éŒ„:	     dir æˆ– dir path
+		     dir å¾Œå¯ä»¥å…‰æ£’é¸åš cd æˆ–è®€æª”çš„å‹•ä½œ
 
-    7. Shell:	     ¤U shell ¥iÁ{®É¸õ¤@­Ó shell ¥X¨Ó¡A¤U¤@¨Ç shell ªº©R¥O
-		     ³Ì«á exit ªğ¦^ QE
+    7. Shell:	     ä¸‹ shell å¯è‡¨æ™‚è·³ä¸€å€‹ shell å‡ºä¾†ï¼Œä¸‹ä¸€äº› shell çš„å‘½ä»¤
+		     æœ€å¾Œ exit è¿”å› QE
 
-    8. ª½±µ¸õ¦æ¸¹:   ¤U line 110 ¥iª½±µ¸õ¨ì²Ä 110 ¦æ
+    8. ç›´æ¥è·³è¡Œè™Ÿ:   ä¸‹ line 110 å¯ç›´æ¥è·³åˆ°ç¬¬ 110 è¡Œ
 
-    9. Á{®Éªº¥¨¶°:   ¤@¯ë¦Ó¨¥¡A¥¨¶°«ü¥O³£¬O©w¸q¦b¥\¯àÁä¤W¡A¦ı¤]¥i¦b©R¥O¦Cª½
-		     ±µ¤U¥¨¶°«ü¥O
+    9. è‡¨æ™‚çš„å·¨é›†:   ä¸€èˆ¬è€Œè¨€ï¼Œå·¨é›†æŒ‡ä»¤éƒ½æ˜¯å®šç¾©åœ¨åŠŸèƒ½éµä¸Šï¼Œä½†ä¹Ÿå¯åœ¨å‘½ä»¤åˆ—ç›´
+		     æ¥ä¸‹å·¨é›†æŒ‡ä»¤
 
-   10. Á{®É©w¸qÁä:   ¦b©R¥O¦CÁ{®É­×§ï¬Y¥\¯àÁäªº©w¸q¡A¦p±N enter Áäªº¥\¯à
-		     §ï¬°¤£´¡¤J¤@¦æ¡Aª½±µ¸õ¨ì¤U¤@¦æªº¶}ÀY¡A¥i¤U
+   10. è‡¨æ™‚å®šç¾©éµ:   åœ¨å‘½ä»¤åˆ—è‡¨æ™‚ä¿®æ”¹æŸåŠŸèƒ½éµçš„å®šç¾©ï¼Œå¦‚å°‡ enter éµçš„åŠŸèƒ½
+		     æ”¹ç‚ºä¸æ’å…¥ä¸€è¡Œï¼Œç›´æ¥è·³åˆ°ä¸‹ä¸€è¡Œçš„é–‹é ­ï¼Œå¯ä¸‹
 		     def enter=[down]
-		     ¥t¥~©w¸q¥\¯àÁä¤]¥iª½±µ¥HÁä½X¨Ó©w¸q¡A¤ñ¤è»¡¡A­ì¥»±z¹w´Á
-		     ¥Î Ctrl-Z ¨Ó§R¦æ¡A¦ı«ö¤F Ctrl-Z ¥X²{
-		     key code: [ 26 ] is not defined¡A«h±z¥i¥H¤U
-		     d 26=[dl] ¨Ó¹F¨ì¥Øªº¡A³oºØ¥\¯à¯S§O¾A¦X©ó¤@¨Ç function
-		     key: f1 ~ f12, home, end, pgup, pgdn ¤£ work ®É¡C
+		     å¦å¤–å®šç¾©åŠŸèƒ½éµä¹Ÿå¯ç›´æ¥ä»¥éµç¢¼ä¾†å®šç¾©ï¼Œæ¯”æ–¹èªªï¼ŒåŸæœ¬æ‚¨é æœŸ
+		     ç”¨ Ctrl-Z ä¾†åˆªè¡Œï¼Œä½†æŒ‰äº† Ctrl-Z å‡ºç¾
+		     key code: [ 26 ] is not definedï¼Œå‰‡æ‚¨å¯ä»¥ä¸‹
+		     d 26=[dl] ä¾†é”åˆ°ç›®çš„ï¼Œé€™ç¨®åŠŸèƒ½ç‰¹åˆ¥é©åˆæ–¼ä¸€äº› function
+		     key: f1 ~ f12, home, end, pgup, pgdn ä¸ work æ™‚ã€‚
 
-   11. Á{®É­×§ïÀô¹Ò: ¥Î set «ü¥O¥i­×§ïÀô¹Ò¡A¦p¼g Makefile ¤@©w­n
+   11. è‡¨æ™‚ä¿®æ”¹ç’°å¢ƒ: ç”¨ set æŒ‡ä»¤å¯ä¿®æ”¹ç’°å¢ƒï¼Œå¦‚å¯« Makefile ä¸€å®šè¦
 		     set blankcompress on
 
-   12. ·j´M:	     l/abc/ ¡B /abc ¡B /abc/  ©¹¤U·j´M¦³ abc ¦r¦êªº¦a¤è
-		     l/def/- ¡B /def/-	      ©¹¤W·j´M¦³ def ¦r¦êªº¦a¤è
-		     lak/a   ¡B l\k/\	      ©¹¤U·j´M¦³ k/ ¦r¦êªº¦a¤è
+   12. æœå°‹:	     l/abc/ ã€ /abc ã€ /abc/  å¾€ä¸‹æœå°‹æœ‰ abc å­—ä¸²çš„åœ°æ–¹
+		     l/def/- ã€ /def/-	      å¾€ä¸Šæœå°‹æœ‰ def å­—ä¸²çš„åœ°æ–¹
+		     lak/a   ã€ l\k/\	      å¾€ä¸‹æœå°‹æœ‰ k/ å­—ä¸²çš„åœ°æ–¹
 		      ^  ^	 ^  ^
-		     l/abc/m  ¡B /abc/m       ©¹¤U·j´M¦b¼Ğ°O°Ï¦³ abc ¦r¦êªº¦a¤è
-		     l/abc/m- ¡B /abc/m-      ©¹¤W·j´M¦b¼Ğ°O°Ï¦³ abc ¦r¦êªº¦a¤è
+		     l/abc/m  ã€ /abc/m       å¾€ä¸‹æœå°‹åœ¨æ¨™è¨˜å€æœ‰ abc å­—ä¸²çš„åœ°æ–¹
+		     l/abc/m- ã€ /abc/m-      å¾€ä¸Šæœå°‹åœ¨æ¨™è¨˜å€æœ‰ abc å­—ä¸²çš„åœ°æ–¹
 
-   13. ·j´M/¨ú¥N:    c/abc/def/ 	      ©¹¤U·j´M¦³ abc ¦r¦ê§ï¬° def
-		     c#ab/#d\b# 	      ©¹¤U·j´M¦³ ab/ ¦r¦ê§ï¬° d\b
+   13. æœå°‹/å–ä»£:    c/abc/def/ 	      å¾€ä¸‹æœå°‹æœ‰ abc å­—ä¸²æ”¹ç‚º def
+		     c#ab/#d\b# 	      å¾€ä¸‹æœå°‹æœ‰ ab/ å­—ä¸²æ”¹ç‚º d\b
 		      ^   ^   ^
-		     c/abc/def/-	      ©¹¤W·j´M¦³ abc ¦r¦ê§ï¬° def
-		     c/abc/dev/m	      ©¹¤U·j´M¼Ğ°O°Ï¦³ abc ¦r¦ê§ï¬° def
-		     c/abc/def/-m	      ©¹¤W·j´M¼Ğ°O°Ï¦³ abc ¦r¦ê§ï¬° def
+		     c/abc/def/-	      å¾€ä¸Šæœå°‹æœ‰ abc å­—ä¸²æ”¹ç‚º def
+		     c/abc/dev/m	      å¾€ä¸‹æœå°‹æ¨™è¨˜å€æœ‰ abc å­—ä¸²æ”¹ç‚º def
+		     c/abc/def/-m	      å¾€ä¸Šæœå°‹æ¨™è¨˜å€æœ‰ abc å­—ä¸²æ”¹ç‚º def
 
-		     ·j¸ß¨ì«á¡A·|¥X²{¦p¤Uªº°T®§ (³o­Ó³¡¥÷©M pe2 ¤£¦P)
+		     æœè©¢åˆ°å¾Œï¼Œæœƒå‡ºç¾å¦‚ä¸‹çš„è¨Šæ¯ (é€™å€‹éƒ¨ä»½å’Œ pe2 ä¸åŒ)
 		     confirm change [y/n/q/a]:
-		     Yes   «ö y ªí­n change¡AµM«á§ä¤U¤@­Ó
-		     No    «ö n ªí¤£§ï¡AµM«á§ä¤U¤@­Ó
-		     Quit  «ö q ªí¤£§ï¡A¤]¤£¦A§ä¤F
-		     All   «ö a ªí¥ş§ï¡A¤£­n¦A°İ¤F
+		     Yes   æŒ‰ y è¡¨è¦ changeï¼Œç„¶å¾Œæ‰¾ä¸‹ä¸€å€‹
+		     No    æŒ‰ n è¡¨ä¸æ”¹ï¼Œç„¶å¾Œæ‰¾ä¸‹ä¸€å€‹
+		     Quit  æŒ‰ q è¡¨ä¸æ”¹ï¼Œä¹Ÿä¸å†æ‰¾äº†
+		     All   æŒ‰ a è¡¨å…¨æ”¹ï¼Œä¸è¦å†å•äº†
 
-		     ¦pªG·Q¦b©R¥O¦C¤U«ü¥O§ï¥ş³¡¦Ó¤£­n¤@­Ó¤@­Ó¸ß°İ¡A«h¦b
-		     ³Ì«á­n¥[ * ¡A¦p:
+		     å¦‚æœæƒ³åœ¨å‘½ä»¤åˆ—ä¸‹æŒ‡ä»¤æ”¹å…¨éƒ¨è€Œä¸è¦ä¸€å€‹ä¸€å€‹è©¢å•ï¼Œå‰‡åœ¨
+		     æœ€å¾Œè¦åŠ  * ï¼Œå¦‚:
 
 		     c/abc/def/*
 
 
-    ª`·N: ¥Ø«e·j´M³£¬O¤j¤p¬O§_°Ï¤À¡A¥Ñ searchcase ¨M©w	!!!!
+    æ³¨æ„: ç›®å‰æœå°‹éƒ½æ˜¯å¤§å°æ˜¯å¦å€åˆ†ï¼Œç”± searchcase æ±ºå®š	!!!!
 
 
-¤K¡B¤w¤ä´©ªº¥¨¶°«ü¥O
+å…«ã€å·²æ”¯æ´çš„å·¨é›†æŒ‡ä»¤
 
-    ¥Ø«e¤w¤ä´©ªº¥¨¶°«ü¥O¦³ (¤W¥b³¡¥÷»P PE2 ¬Û®e¡A¤U¥b³¡¥÷«h¬° QE ¦Û¤vªº¥¨¶°)
+    ç›®å‰å·²æ”¯æ´çš„å·¨é›†æŒ‡ä»¤æœ‰ (ä¸ŠåŠéƒ¨ä»½èˆ‡ PE2 ç›¸å®¹ï¼Œä¸‹åŠéƒ¨ä»½å‰‡ç‚º QE è‡ªå·±çš„å·¨é›†)
 
-    «ü	 ¥O		     ÁY¼g	     ¥\ ¯à Â² ­z
+    æŒ‡	 ä»¤		     ç¸®å¯«	     åŠŸ èƒ½ ç°¡ è¿°
     ---------------------------------------------------------------------
-    [backtab word]	     [bw]	    ©¹¦^¸õ¤W­Ó¦r
-    [beep]		     [bp]	    µo¥X beep Án
-    [begin line]	     [bl]	    ¨ì¦æªº¶}ÀY
-    [begin mark]	     [bm]	    ¸õ¨ì mark °Ïªº¶}ÀY
-    [begin word]	     [wb]	    ¸õ¨ì¦rªº¶}ÀY
-    [bottom]		     [bo]	    ¸õ¨ìÀÉ®×ªºµ²§ô
-    [bottom edge]	     [be]	    ¸õ¨ì¿Ã¹õ³Ì¤U¤@¦æ
-    [center line]	     [cl]	    ±N´å¼Ğ©Ò¦b¦ì¸m½Õ¾ã¦b¤¤¶¡
-    [command toggle]	     [cg]	    ©R¥O°Ï©M¸ê®Æ°Ïªº¤Á´«
-    [copy from command]      [cf]	    ±N©R¥O¦Cªº¸ê®Æ«ş¨©¨ì¸ê®Æ°Ï
-    [copy mark] 	     [cm]	    ±N¼Ğ°O°Ïªº¸ê®Æ«ş¨©¨ì´å¼Ğ©Ò¦b¦ì¸m
-    [copy to command]	     [ct]	    ±N´å¼Ğ©Ò¦b¸ê®Æ°Ïªº¤º®e«ş¨©¨ì©R¥O¦C
-    [cursor command]	     [cc]	    ¸õ¨ì©R¥O¦C
-    [cursor data]	     [ca]	    ¸õ¨ì¸ê®Æ°Ï
-    [delete char]	     [dc]	    §R°£¤@­Ó¦r¤¸
-    [delete line]	     [dl]	    §R°£¤@¦æ
-    [delete mark]	     [dm]	    §R°£¼Ğ°O°Ï
-    [down]		     [down]	    ´å¼Ğ©¹¤U¤@®æ
-    [edit]		     [e]	    ½s¿è¤U­ÓÀÉ®×
-    [end line]		     [el]	    ´å¼Ğ²¾¨ì¤@¦æªº³Ì«á
-    [end mark]		     [em]	    ´å¼Ğ²¾¨ì¼Ğ°O°Ïªº³Ì«á
-    [end word]		     [we]	    ´å¼Ğ²¾¨ì¦rªºµ²§À
-    [erase begin line]	     [eb]	    §R°£´å¼Ğ¥H«áªº¸ê®Æ
-    [erase end line]	     [ee]	    §R°£´å¼Ğ¥H«eªº¸ê®Æ
-    [execute]		     [ex]	    °õ¦æ©R¥O¦Cªº©R¥O
-    [fill mark] 	     [fm]	    ±N¼Ğ°O°Ï¶ñ¤J¤@­Ó¦r
-    [first nonblank]	     [fn]	    ¸õ¨ì´å¼Ğ©Ò¦b¦æ²Ä¤@­Ó«DªÅ¥Õªº¦r¤¸
-    [insert line]	     [il]	    ´¡¤J¤@¦æ
-    [insert mode]	     [im]	    ¿é¤J¼Ò¦¡¤Á´«¦¨´¡¤J¼Ò¦¡
-    [insert toggle]	     [it]	    ¤Á´«¿é¤J¼Ò¦¡
-    [join]		     [jo]	    ±N¤U¤@¦æ±µ¨ì¥»¦æ«á­±
-    [left]		     [left]	    ´å¼Ğ©¹¥ª¤@®æ
-    [lowercase] 	     [lc]	    ±N¼Ğ°O°Ïªº©Ò¦³¦rÂà¦¨¤p¼g
-    [mark block]	     [mb]	    °µ block §Î¦¡ªº¼Ğ°O°Ï
-    [mark line] 	     [ml]	    °µ¦æ§Î¦¡ªº¼Ğ°O°Ï
-    [move mark] 	     [mm]	    ·h°Ê¼Ğ°O°Ï¦Ü´å¼Ğ¦ì¸m
-    [overlay block]	     [ob]	    ¥Î½Æ»\ªº¤è¦¡½Æ»s block §Î¦¡ªº¼Ğ°O°Ï
-    [page down] 	     [pd]	    ¸õ¤U¤@­¶
-    [page up]		     [pu]	    ¸õ¤W¤@­¶
-    [pop mark]		     [po]	    ±q°ïÅ|¨ú¥X¼Ğ°O°Ï
-    [push mark] 	     [ps]	    ±N¼Ğ°O°Ï©ñ¶i°ïÅ|
-    [replace mode]	     [rm]	    ¿é¤J¼Ò¦¡¤Á´«¦¨¨ú¥N¼Ò¦¡
-    [right]		     [right]	    ´å¼Ğ©¹¥k¤@®æ
-    [rubout]		     [ro]	    §R°£´å¼Ğ«e¤@­Ó¦r¤¸
-    [scrolldown]	     [scrolldown]   ¿Ã¹õ¤W±²
-    [scrollup]		     [scrollup]     ¿Ã¹õ¤U±²
-    [scrollleft]	     [scrollleft]   ¿Ã¹õ¥ª±²
-    [scrollright]	     [scrollright]  ¿Ã¹õ¥k±²
-    [shift left]	     [sl]	    ±N¼Ğ°O°Ï¸ê®Æ©¹¥ª±À¤@®æ
-    [shift right]	     [sr]	    ±N¼Ğ°O°Ï¸ê®Æ©¹¥k±À¤@®æ
-    [split]		     [sp]	    ±N´å¼Ğ«áªº¸ê®Æ²¾¨ì¤U¤@¦æ
-    [tab]		     [tb]	    ¸õ¨ì¤U­Ó©w¦ìÂI
-    [tab word]		     [tw]	    ¸õ¨ì¤U¤@­Ó¦r
-    [top]		     [to]	    ¸õ¨ìÀÉ®×ªº¶}ÀY
-    [top edge]		     [te]	    ¸õ¨ì¿Ã¹õ³Ì¤W¤@¦æ
-    [undo]		     [ud]	    ÁÙ­ì¿ù»~ªº¿é¤J
-    [unmark]		     [um]	    ¨ú®ø¼Ğ°O°Ï
-    [up]		     [up]	    ´å¼Ğ©¹¤W¤@®æ
-    [uppercase] 	     [uc]	    ±N¼Ğ°O°Ïªº©Ò¦³¦rÂà¦¨¤j¼g
-			     [?b]	    ¬d¸ß blankcompress ªºª¬ºA
-			     [?s]	    ¬d¸ß searchcase ªºª¬ºA
-    [quit]		     [quit]	    Â÷¶}(¤£Àx¦s)
-    [clear marks]	     [ck]	    ²M°£¼Ğ°O°ïÅ|
+    [backtab word]	     [bw]	    å¾€å›è·³ä¸Šå€‹å­—
+    [beep]		     [bp]	    ç™¼å‡º beep è²
+    [begin line]	     [bl]	    åˆ°è¡Œçš„é–‹é ­
+    [begin mark]	     [bm]	    è·³åˆ° mark å€çš„é–‹é ­
+    [begin word]	     [wb]	    è·³åˆ°å­—çš„é–‹é ­
+    [bottom]		     [bo]	    è·³åˆ°æª”æ¡ˆçš„çµæŸ
+    [bottom edge]	     [be]	    è·³åˆ°è¢å¹•æœ€ä¸‹ä¸€è¡Œ
+    [center line]	     [cl]	    å°‡æ¸¸æ¨™æ‰€åœ¨ä½ç½®èª¿æ•´åœ¨ä¸­é–“
+    [command toggle]	     [cg]	    å‘½ä»¤å€å’Œè³‡æ–™å€çš„åˆ‡æ›
+    [copy from command]      [cf]	    å°‡å‘½ä»¤åˆ—çš„è³‡æ–™æ‹·è²åˆ°è³‡æ–™å€
+    [copy mark] 	     [cm]	    å°‡æ¨™è¨˜å€çš„è³‡æ–™æ‹·è²åˆ°æ¸¸æ¨™æ‰€åœ¨ä½ç½®
+    [copy to command]	     [ct]	    å°‡æ¸¸æ¨™æ‰€åœ¨è³‡æ–™å€çš„å…§å®¹æ‹·è²åˆ°å‘½ä»¤åˆ—
+    [cursor command]	     [cc]	    è·³åˆ°å‘½ä»¤åˆ—
+    [cursor data]	     [ca]	    è·³åˆ°è³‡æ–™å€
+    [delete char]	     [dc]	    åˆªé™¤ä¸€å€‹å­—å…ƒ
+    [delete line]	     [dl]	    åˆªé™¤ä¸€è¡Œ
+    [delete mark]	     [dm]	    åˆªé™¤æ¨™è¨˜å€
+    [down]		     [down]	    æ¸¸æ¨™å¾€ä¸‹ä¸€æ ¼
+    [edit]		     [e]	    ç·¨è¼¯ä¸‹å€‹æª”æ¡ˆ
+    [end line]		     [el]	    æ¸¸æ¨™ç§»åˆ°ä¸€è¡Œçš„æœ€å¾Œ
+    [end mark]		     [em]	    æ¸¸æ¨™ç§»åˆ°æ¨™è¨˜å€çš„æœ€å¾Œ
+    [end word]		     [we]	    æ¸¸æ¨™ç§»åˆ°å­—çš„çµå°¾
+    [erase begin line]	     [eb]	    åˆªé™¤æ¸¸æ¨™ä»¥å¾Œçš„è³‡æ–™
+    [erase end line]	     [ee]	    åˆªé™¤æ¸¸æ¨™ä»¥å‰çš„è³‡æ–™
+    [execute]		     [ex]	    åŸ·è¡Œå‘½ä»¤åˆ—çš„å‘½ä»¤
+    [fill mark] 	     [fm]	    å°‡æ¨™è¨˜å€å¡«å…¥ä¸€å€‹å­—
+    [first nonblank]	     [fn]	    è·³åˆ°æ¸¸æ¨™æ‰€åœ¨è¡Œç¬¬ä¸€å€‹éç©ºç™½çš„å­—å…ƒ
+    [insert line]	     [il]	    æ’å…¥ä¸€è¡Œ
+    [insert mode]	     [im]	    è¼¸å…¥æ¨¡å¼åˆ‡æ›æˆæ’å…¥æ¨¡å¼
+    [insert toggle]	     [it]	    åˆ‡æ›è¼¸å…¥æ¨¡å¼
+    [join]		     [jo]	    å°‡ä¸‹ä¸€è¡Œæ¥åˆ°æœ¬è¡Œå¾Œé¢
+    [left]		     [left]	    æ¸¸æ¨™å¾€å·¦ä¸€æ ¼
+    [lowercase] 	     [lc]	    å°‡æ¨™è¨˜å€çš„æ‰€æœ‰å­—è½‰æˆå°å¯«
+    [mark block]	     [mb]	    åš block å½¢å¼çš„æ¨™è¨˜å€
+    [mark line] 	     [ml]	    åšè¡Œå½¢å¼çš„æ¨™è¨˜å€
+    [move mark] 	     [mm]	    æ¬å‹•æ¨™è¨˜å€è‡³æ¸¸æ¨™ä½ç½®
+    [overlay block]	     [ob]	    ç”¨è¤‡è“‹çš„æ–¹å¼è¤‡è£½ block å½¢å¼çš„æ¨™è¨˜å€
+    [page down] 	     [pd]	    è·³ä¸‹ä¸€é 
+    [page up]		     [pu]	    è·³ä¸Šä¸€é 
+    [pop mark]		     [po]	    å¾å †ç–Šå–å‡ºæ¨™è¨˜å€
+    [push mark] 	     [ps]	    å°‡æ¨™è¨˜å€æ”¾é€²å †ç–Š
+    [replace mode]	     [rm]	    è¼¸å…¥æ¨¡å¼åˆ‡æ›æˆå–ä»£æ¨¡å¼
+    [right]		     [right]	    æ¸¸æ¨™å¾€å³ä¸€æ ¼
+    [rubout]		     [ro]	    åˆªé™¤æ¸¸æ¨™å‰ä¸€å€‹å­—å…ƒ
+    [scrolldown]	     [scrolldown]   è¢å¹•ä¸Šæ²
+    [scrollup]		     [scrollup]     è¢å¹•ä¸‹æ²
+    [scrollleft]	     [scrollleft]   è¢å¹•å·¦æ²
+    [scrollright]	     [scrollright]  è¢å¹•å³æ²
+    [shift left]	     [sl]	    å°‡æ¨™è¨˜å€è³‡æ–™å¾€å·¦æ¨ä¸€æ ¼
+    [shift right]	     [sr]	    å°‡æ¨™è¨˜å€è³‡æ–™å¾€å³æ¨ä¸€æ ¼
+    [split]		     [sp]	    å°‡æ¸¸æ¨™å¾Œçš„è³‡æ–™ç§»åˆ°ä¸‹ä¸€è¡Œ
+    [tab]		     [tb]	    è·³åˆ°ä¸‹å€‹å®šä½é»
+    [tab word]		     [tw]	    è·³åˆ°ä¸‹ä¸€å€‹å­—
+    [top]		     [to]	    è·³åˆ°æª”æ¡ˆçš„é–‹é ­
+    [top edge]		     [te]	    è·³åˆ°è¢å¹•æœ€ä¸Šä¸€è¡Œ
+    [undo]		     [ud]	    é‚„åŸéŒ¯èª¤çš„è¼¸å…¥
+    [unmark]		     [um]	    å–æ¶ˆæ¨™è¨˜å€
+    [up]		     [up]	    æ¸¸æ¨™å¾€ä¸Šä¸€æ ¼
+    [uppercase] 	     [uc]	    å°‡æ¨™è¨˜å€çš„æ‰€æœ‰å­—è½‰æˆå¤§å¯«
+			     [?b]	    æŸ¥è©¢ blankcompress çš„ç‹€æ…‹
+			     [?s]	    æŸ¥è©¢ searchcase çš„ç‹€æ…‹
+    [quit]		     [quit]	    é›¢é–‹(ä¸å„²å­˜)
+    [clear marks]	     [ck]	    æ¸…é™¤æ¨™è¨˜å †ç–Š
     ---------------------------------------------------------------------
-    [kill line] 	     [kl]	  §R°£´å¼Ğ«áªº¸ê®Æ¡A­Y´å¼Ğ¤w¦b³Ì«á
-					  «h±N¤U¤@¦æ±µ¤W¨Ó
-    [search]		     [search]	  QE §Î¦¡ªº¸ê®Æ·j´M
-    [menu]		     [menu]	  ¤U©Ô¦¡¥\¯àªí
-    [history]		     [history]	  ¥s¥X©R¥O¦C¾ú¥v°O¿ı
-    [quit all]		     [quit all]   Ãö³¬©Ò¦³ÀÉ(¤£¸ß°İ¡B¤]¤£Àx¦s)¸õ¥X QE
-    [file all]		     [file all]   Àx¦s©Ò¦³³Q§ó°ÊªºÀÉ®×¡A¨ÃÂ÷¶}
-			     [?k]	  ¬d¸ß Ctrl-K ªºª¬ºA
-			     [?q]	  ¬d¸ß Ctrl-Q ªºª¬ºA
-			     [?x]	  ¬d¸ß Ctrl-X ªºª¬ºA
-			     [?5]	  ¬d¸ß¤¤¤å°T®§¶}Ãö
+    [kill line] 	     [kl]	  åˆªé™¤æ¸¸æ¨™å¾Œçš„è³‡æ–™ï¼Œè‹¥æ¸¸æ¨™å·²åœ¨æœ€å¾Œ
+					  å‰‡å°‡ä¸‹ä¸€è¡Œæ¥ä¸Šä¾†
+    [search]		     [search]	  QE å½¢å¼çš„è³‡æ–™æœå°‹
+    [menu]		     [menu]	  ä¸‹æ‹‰å¼åŠŸèƒ½è¡¨
+    [history]		     [history]	  å«å‡ºå‘½ä»¤åˆ—æ­·å²è¨˜éŒ„
+    [quit all]		     [quit all]   é—œé–‰æ‰€æœ‰æª”(ä¸è©¢å•ã€ä¹Ÿä¸å„²å­˜)è·³å‡º QE
+    [file all]		     [file all]   å„²å­˜æ‰€æœ‰è¢«æ›´å‹•çš„æª”æ¡ˆï¼Œä¸¦é›¢é–‹
+			     [?k]	  æŸ¥è©¢ Ctrl-K çš„ç‹€æ…‹
+			     [?q]	  æŸ¥è©¢ Ctrl-Q çš„ç‹€æ…‹
+			     [?x]	  æŸ¥è©¢ Ctrl-X çš„ç‹€æ…‹
+			     [?5]	  æŸ¥è©¢ä¸­æ–‡è¨Šæ¯é–‹é—œ
 
 
-¤E¡B©|¥¼¤ä´©ªº PE2 ¥¨¶°
+ä¹ã€å°šæœªæ”¯æ´çš„ PE2 å·¨é›†
 
     [backtab]
     [center in margins]
