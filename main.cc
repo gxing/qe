@@ -10,6 +10,7 @@
 #include <stdlib.h>
 #include <unistd.h>
 #include <pwd.h>
+#include <locale.h>
 #include "config.h"
 #include "version.h"
 #include "dirbuffer.h"
@@ -30,6 +31,7 @@ int main(int argc, char *argv[])
     char	    *profile = NULL;
 
 
+    setlocale(LC_ALL, "");
     while ((c = getopt(argc, argv, "hp:t:")) != EOF) {
 	char  *envbuff;
 
