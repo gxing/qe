@@ -29,7 +29,7 @@ char *qeStrdup(const char *str) {
     return ptr;
 }
 
-void qeFree(char *str) {
+void qeFree(const char *str) {
     if (str != NULL) delete str;
     str = NULL;
 }

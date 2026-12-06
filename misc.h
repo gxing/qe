@@ -13,7 +13,7 @@
 #include <libgen.h>
 
 char *qeStrdup(const char *str);
-void qeFree(char *ptr);
+void qeFree(const char *ptr);
 
 // char * decode_base64(const char *str);
 

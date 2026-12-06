@@ -6,7 +6,7 @@
 #include "filebuffer.h"
 
 struct {
-    char *key;
+    const char *key;
     int  first;
     int  second;
 } kstr[] = {

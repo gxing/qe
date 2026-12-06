@@ -267,9 +267,11 @@ void filebuffer::init_curses(void) {
     if (screen_columns == 0) {
 	char   entrybuf[1024];
 	char   *term = getenv("TERM");
+    NCURSES_CONST char * co=(NCURSES_CONST char *)"co";
+    NCURSES_CONST char * li=(NCURSES_CONST char *)"li";
 	if (term != NULL && tgetent(entrybuf, term) != -1) {   // read in entry
-	    screen_columns = tgetnum("co");
-	    screen_lines   = tgetnum("li");
+	    screen_columns = tgetnum(co);
+	    screen_lines   = tgetnum(li);
 	} else {
 	    screen_columns = 80;
 	    screen_lines   = 24;
@@ -820,7 +822,7 @@ void filebuffer::display_messages(const int msgno) {
 }
 
 void filebuffer::display_messages(void) {
-    static char *buffer =
+    static const char *buffer =
     "  qe v" QE_VERSION
     " (c) written by  Jiann-Ching Liu,	 !!! ABSOLUTELY NO WARRANTY !!!";
 

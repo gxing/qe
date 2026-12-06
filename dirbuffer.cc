@@ -23,7 +23,7 @@
 
 static time_t  current_time;
 
-static char *monthstring[] = {
+static const char *monthstring[] = {
     "Jan", "Feb", "Mar", "Apr", "May", "Jun",
     "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"
 };

@@ -98,7 +98,7 @@
 class keycmd {
 public:
     int     cmd;
-    char    *str;
+    const char    *str;
     int     (filebuffer::*action)(void);
     keycmd  *next;
 };
@@ -117,7 +117,7 @@ int init_keycmd(void);
 
 
 struct command_mapping {
-    char   *command;
+    const char   *command;
     int    (filebuffer::*action)(void);
     int    cmd;
 };
