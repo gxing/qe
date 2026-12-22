@@ -34,6 +34,13 @@ void qeFree(const char *str) {
     str = NULL;
 }
 
+size_t count_utf8_code_points(const char *s) {
+    size_t count = 0;
+    while (*s) {
+        count += (*s++ & 0xC0) != 0x80;
+    }
+    return count;
+}
 
 // char * decode_base64(const char *str) {
 //     static char buffer[MAX_BUFFER_LEN+1];
