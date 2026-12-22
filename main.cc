@@ -42,7 +42,7 @@ int main(int argc, char *argv[])
 	    envbuff = new char[strlen(optarg) + 6];
 	    sprintf(envbuff, "TERM=%s", optarg);
 	    putenv(envbuff);
-	    delete envbuff;
+	    delete [] envbuff;
 	    break;
 	case 'p':
 	    profile = optarg;
