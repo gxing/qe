@@ -3,11 +3,11 @@
 CC=	g++
 
 # CFLAGS=-Wall -O2
-CFLAGS=-Wall -O2 -DHAS_VSNPRINTF -I/usr/include/ncurses
+CFLAGS=-g -Wall -O0 -DHAS_VSNPRINTF -I/usr/include/ncurses
 
 ## Linux
 # CFLAGS=-Wall -O2 -DHAS_VSNPRINTF -I/usr/include/ncurses
-# LFLAGS= -lncursesw
+LFLAGS= -lncursesw
 
 ## Solaris / IRIX
 # CFLAGS=-Wall -O2
@@ -19,7 +19,7 @@ CFLAGS=-Wall -O2 -DHAS_VSNPRINTF -I/usr/include/ncurses
 # DEFAULT_PROFILE=$(INSTDIR)/lib
 # CFLAGS=-Wall -O2 -DDEFAULT_PROFILE=\"$(DEFAULT_PROFILE)\" -I/usr/include/ncurses
 
-LFLAGS= -lncurses
+#LFLAGS= -lncurses
 
 
 SRC=	main.cc filebuffer.cc fbcmd.cc fbcmdln.cc fbgetch.cc fbcmdmove.cc \
