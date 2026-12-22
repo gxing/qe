@@ -597,7 +597,7 @@ void filebuffer::display_status(void) {
 	      buffer_y + 1, total_line,
 	      mode == FB_DATAAREA_MODE ? buffer_x + 1 : cmdline_idx + 1,
 	      (big5msg_flag == 1) ?
-	      (input_mode == FB_INSERT_MODE  ? "<I>插入" : "<R>取代") :
+	      (input_mode == FB_INSERT_MODE  ? "<I>插入" : "<R>替换") :
 	      (input_mode == FB_INSERT_MODE  ? " Insert" : "Replace"));
 
 }
